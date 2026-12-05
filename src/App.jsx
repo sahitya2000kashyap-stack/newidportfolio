@@ -22,7 +22,6 @@ export default function App() {
       <Router>
         <MetaUpdater />
         <div className="min-h-dvh bg-[#fafafa] text-[#171717] font-sans selection:bg-[#171717] selection:text-[#fafafa] flex flex-col">
-          <CustomCursor />
           <Navbar />
           <main className="flex-grow">
             <Routes>
@@ -49,6 +48,7 @@ export default function App() {
           </main>
           <Footer />
           <ScrollToTopButton />
+          <CustomCursor />
         </div>
       </Router>
     </ErrorBoundary>

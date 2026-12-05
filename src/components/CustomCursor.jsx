@@ -115,23 +115,23 @@ export default function CustomCursor() {
         }`}
       >
         <span
-          className={`size-2.5 rounded-full transition-transform duration-150 ease-out ${
-            isHovered
-              ? isDark
-                ? 'scale-[2.4] bg-white/10 border border-white/80'
-                : 'scale-[2.4] bg-neutral-900/5 border border-neutral-900/80'
-              : isDark
-                ? 'scale-100 bg-white ring-1 ring-black/40'
-                : 'scale-100 bg-neutral-900 ring-1 ring-white/70'
+          className={`absolute inset-0 rounded-full transition-[transform,opacity] duration-150 ease-out ${
+            isHovered ? 'scale-100 opacity-100' : 'scale-50 opacity-0'
+          } ${
+            isDark
+              ? 'bg-white/15 border border-white/80'
+              : 'bg-neutral-900/5 border border-neutral-900/80'
           }`}
         />
-        {isHovered && (
-          <span
-            className={`absolute size-1 rounded-full ${
-              isDark ? 'bg-white' : 'bg-neutral-900'
-            }`}
-          />
-        )}
+        <span
+          className={`size-2.5 rounded-full transition-transform duration-150 ease-out ${
+            isHovered ? 'scale-[0.4]' : 'scale-100'
+          } ${
+            isDark
+              ? 'bg-white ring-1 ring-black/40'
+              : 'bg-neutral-900 ring-1 ring-white/70'
+          }`}
+        />
       </div>
     </>
   );

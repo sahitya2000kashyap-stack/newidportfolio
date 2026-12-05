@@ -8,7 +8,7 @@ export default function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <nav className="sticky top-0 z-50 bg-[#fafafa]/95 backdrop-blur-sm border-b border-neutral-200/80">
+    <nav className="sticky top-0 z-30 bg-[#fafafa]/95 backdrop-blur-sm border-b border-neutral-200/80">
       <div className="max-w-[1400px] mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
         <Link 
           to="/" 

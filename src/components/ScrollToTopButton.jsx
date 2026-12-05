@@ -27,7 +27,7 @@ export default function ScrollToTopButton() {
         bottom: 'max(1.5rem, env(safe-area-inset-bottom))',
         right: 'max(1.5rem, env(safe-area-inset-right))'
       }}
-      className="fixed z-50 p-3 rounded-lg bg-neutral-900 text-white shadow-md hover:bg-neutral-800 border border-neutral-800 active:scale-[0.98] transition-[background-color,transform] duration-150 ease-out flex items-center justify-center cursor-pointer"
+      className="fixed z-40 p-3 rounded-lg bg-neutral-900 text-white shadow-md hover:bg-neutral-800 border border-neutral-800 active:scale-[0.98] transition-[background-color,transform] duration-150 ease-out flex items-center justify-center cursor-pointer"
     >
       <ArrowUp className="size-4" strokeWidth={1.5} aria-hidden="true" />
     </button>
