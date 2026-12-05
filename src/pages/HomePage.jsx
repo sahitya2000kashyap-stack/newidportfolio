@@ -87,7 +87,7 @@ export default function HomePage() {
             </h2>
           </div>
           <span className="text-xs font-mono text-neutral-500 self-end sm:self-auto shrink-0">
-            In production · NDA
+            Personal WIP 
           </span>
         </div>
 
