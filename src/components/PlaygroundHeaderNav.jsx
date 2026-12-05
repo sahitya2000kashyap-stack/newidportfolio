@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, Sparkles, Terminal } from 'lucide-react';
+import { ArrowLeft, Grid2x2, Terminal } from 'lucide-react';
 
 export default function PlaygroundHeaderNav() {
   const location = useLocation();
@@ -8,38 +8,38 @@ export default function PlaygroundHeaderNav() {
   const isExperiments = location.pathname === '/experiments';
 
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mb-12 border-b border-neutral-100 pb-8">
+    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mb-12 border-b border-neutral-200 pb-6">
       <Link 
         to="/" 
-        className="group inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] text-neutral-400 hover:text-neutral-900 transition-colors uppercase font-mono"
+        className="group inline-flex items-center gap-2 font-mono text-xs text-neutral-500 hover:text-neutral-900 transition-colors duration-150"
       >
-        <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-1 transition-transform" /> Back to home
+        <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden="true" />
+        <span>Back to home</span>
       </Link>
 
-      {/* Dual Tab Switcher Pill Navigation */}
-      <div className="inline-flex items-center p-1 rounded-full bg-neutral-100 border border-neutral-200 font-mono text-xs shadow-xs self-start sm:self-auto">
+      {/* Dual Tab Switcher */}
+      <div className="inline-flex items-center p-1 rounded-lg bg-[#f4f4f5] border border-neutral-200 text-sm self-start sm:self-auto gap-1">
         <Link
           to="/playground"
-          className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full font-medium transition-all duration-200 ${
+          className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-md font-medium transition-[background-color,color] duration-150 ${
             isPlayground
-              ? 'bg-neutral-900 text-white shadow-xs'
-              : 'text-neutral-500 hover:text-neutral-900'
+              ? 'bg-neutral-900 text-white'
+              : 'text-neutral-600 hover:text-neutral-900'
           }`}
         >
-          <Sparkles className="w-3.5 h-3.5" />
+          <Grid2x2 className="size-4" strokeWidth={1.5} aria-hidden="true" />
           <span>Visual Lab</span>
         </Link>
         <Link
           to="/experiments"
-          className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full font-medium transition-all duration-200 ${
+          className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-md font-medium transition-[background-color,color] duration-150 ${
             isExperiments
-              ? 'bg-neutral-900 text-white shadow-xs'
-              : 'text-neutral-500 hover:text-neutral-900'
+              ? 'bg-neutral-900 text-white'
+              : 'text-neutral-600 hover:text-neutral-900'
           }`}
         >
-          <Terminal className="w-3.5 h-3.5" />
+          <Terminal className="size-4" strokeWidth={1.5} aria-hidden="true" />
           <span>Experiments</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
         </Link>
       </div>
     </div>

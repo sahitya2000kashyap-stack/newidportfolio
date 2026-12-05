@@ -5,7 +5,7 @@ export const COMMERCIAL_PROGRAMS = [
     iconType: "layers",
     items: [
       {
-        title: "2 Dual-Function Utility Stool & Cleaning Bucket System",
+        title: "Dual-Function Utility Stool & Cleaning Bucket System",
         tag: "Aesthetics & Anthropometric Seating",
         desc: "Architected a dual-purpose sanitary domestic stool-cum-bucket meeting high-volume injection constraints. Features structural load-bearing rib matrices, quick single-pull tooling, and stackable container logistics.",
         imageId: "commercial-stool-bucket-system",
@@ -24,7 +24,7 @@ export const COMMERCIAL_PROGRAMS = [
     iconType: "droplets",
     items: [
       {
-        title: "2 High-Capacity Institutional Floor-Standing Purification Station",
+        title: "High-Capacity Institutional Floor-Standing Purification Station",
         tag: "Industrial Canteen & Enterprise Architecture",
         desc: "Designed an industrial-scale standing RO purification station for high-footfall institutions, canteens, and enterprise workspaces. Multi-bay maintenance access and insulated foam tanks.",
         imageId: "commercial-standing-ro-purifier",

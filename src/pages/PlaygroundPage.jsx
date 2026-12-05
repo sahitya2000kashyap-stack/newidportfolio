@@ -1,28 +1,29 @@
 import React, { useEffect } from 'react';
-import { Sparkles } from 'lucide-react';
+import { Grid2x2 } from 'lucide-react';
 import ProjectImage from '../components/ProjectImage';
 import PlaygroundHeaderNav from '../components/PlaygroundHeaderNav';
 import { PLAYGROUND_RENDERS } from '../data/playgroundData';
 
-/* --- PAGE 4: PLAYGROUND WITH SHIMMER LOADERS --- */
+/* --- PAGE 4: PLAYGROUND --- */
 export default function PlaygroundPage() {
   useEffect(() => { 
     window.scrollTo(0, 0); 
   }, []);
 
   return (
-    <div className="max-w-[1400px] mx-auto px-6 md:px-12 pt-20 pb-32">
+    <div className="max-w-[1400px] mx-auto px-6 md:px-12 pt-16 pb-24">
       <PlaygroundHeaderNav />
       
-      <header className="max-w-3xl mb-14">
-        <div className="inline-flex items-center gap-2 mb-6 text-[10px] font-bold text-neutral-900 bg-neutral-100 border border-neutral-200 px-3 py-1 rounded-full uppercase tracking-widest">
-          <Sparkles className="w-3 h-3 text-neutral-900" /> Visual Lab &amp; Playground
+      <header className="max-w-3xl mb-12">
+        <div className="inline-flex items-center gap-2 mb-6 font-mono text-xs text-neutral-600">
+          <Grid2x2 className="size-4" strokeWidth={1.5} aria-hidden="true" />
+          <span>Visual Lab &amp; Playground</span>
         </div>
-        <h1 className="text-5xl md:text-7xl font-medium tracking-tight text-neutral-900 mb-6 leading-tight">
+        <h1 className="text-4xl md:text-6xl font-medium text-neutral-900 mb-6 leading-[1.08] text-balance">
           Renders, Form Studies <br />&amp; Explorations
         </h1>
-        <p className="text-xl text-neutral-500 leading-relaxed font-light">
-          A visual archive of unconstrained CAD experiments, clay models, rapid CMF studies, Blender visual labs, and Grasshopper iterations.
+        <p className="text-lg md:text-xl text-neutral-600 leading-relaxed font-normal text-pretty">
+          An ongoing archive of CAD form studies, clay models, CMF samples, Blender lighting setups, and Grasshopper definitions.
         </p>
       </header>
 
@@ -34,7 +35,7 @@ export default function PlaygroundPage() {
           {PLAYGROUND_RENDERS.map((item, idx) => (
             <div 
               key={idx} 
-              className="break-inside-avoid rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-100 shadow-xs hover:border-neutral-400 transition-all duration-300 group"
+              className="break-inside-avoid rounded-xl overflow-hidden border border-neutral-200 bg-neutral-100 hover:border-neutral-400 transition-colors duration-150"
             >
               <ProjectImage 
                 id={item.id} 
@@ -42,7 +43,7 @@ export default function PlaygroundPage() {
                 fitMode="object-cover"
                 withLoader={true}
                 priority={idx < 4}
-                className="w-full h-auto transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                className="w-full h-auto"
               />
             </div>
           ))}

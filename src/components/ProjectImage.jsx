@@ -47,11 +47,11 @@ export default function ProjectImage({
   if (!src) {
     return (
       <div className={`bg-neutral-100 flex flex-col items-center justify-center text-center p-6 w-full h-full min-h-[160px] border border-dashed border-neutral-300 rounded-xl ${className}`}>
-        <ImageIcon className="w-8 h-8 text-neutral-300 mb-2 stroke-1" />
-        <span className="font-mono text-[11px] text-neutral-600 font-bold tracking-wider">
+        <ImageIcon className="size-6 text-neutral-400 mb-2" strokeWidth={1.5} aria-hidden="true" />
+        <span className="font-mono text-xs text-neutral-600 font-medium">
           {id ? `${id}.webp` : "Render Preview"}
         </span>
-        <span className="font-mono text-[9px] text-neutral-400 mt-0.5">Missing: src/assets/**/{id}</span>
+        <span className="font-mono text-xs text-neutral-500 mt-1">Missing: src/assets/**/{id}</span>
       </div>
     );
   }
@@ -64,8 +64,8 @@ export default function ProjectImage({
   return (
     <div className={`relative w-full ${isAutoHeight ? 'h-auto' : 'h-full'} overflow-hidden ${className}`}>
       {withLoader && !isLoaded && (
-        <div className="absolute inset-0 bg-neutral-100 animate-pulse flex items-center justify-center">
-          <div className="w-5 h-5 rounded-full border-2 border-neutral-300 border-t-neutral-600 animate-spin" />
+        <div className="absolute inset-0 bg-neutral-100 flex items-center justify-center">
+          <div className="size-5 rounded-full border-2 border-neutral-300 border-t-neutral-600 animate-spin motion-reduce:animate-none" />
         </div>
       )}
       <img 
@@ -77,8 +77,8 @@ export default function ProjectImage({
         width={width}
         height={height}
         onLoad={() => setIsLoaded(true)}
-        className={`${fitMode} w-full ${isAutoHeight ? 'h-auto block' : 'h-full'} ${imgClassName} transition-all duration-700 ease-out ${
-          withLoader ? (isLoaded ? 'opacity-100 blur-0 scale-100' : 'opacity-0 blur-xs scale-102') : 'opacity-100'
+        className={`${fitMode} w-full ${isAutoHeight ? 'h-auto block' : 'h-full'} ${imgClassName} transition-opacity duration-300 ease-out ${
+          withLoader ? (isLoaded ? 'opacity-100' : 'opacity-0') : 'opacity-100'
         }`} 
       />
     </div>

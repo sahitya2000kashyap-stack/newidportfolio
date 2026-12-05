@@ -107,8 +107,12 @@ export default function MetaUpdater() {
       }
     }
 
-    // Fallback
-    updateMetaTags(STATIC_ROUTE_META['/']);
+    // 404 / unmatched route fallback
+    updateMetaTags({
+      title: 'Page Not Found (404) | Sahitya Kashyap',
+      description: 'The requested page could not be found. Navigate back to the industrial design portfolio of Sahitya Kashyap.',
+      canonical: '/404'
+    });
   }, [location.pathname]);
 
   return null;

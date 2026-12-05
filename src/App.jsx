@@ -21,7 +21,7 @@ export default function App() {
     <ErrorBoundary>
       <Router>
         <MetaUpdater />
-        <div className="min-h-screen bg-white text-neutral-900 font-sans selection:bg-neutral-900 selection:text-white flex flex-col">
+        <div className="min-h-dvh bg-[#fafafa] text-[#171717] font-sans selection:bg-[#171717] selection:text-[#fafafa] flex flex-col">
           <CustomCursor />
           <Navbar />
           <main className="flex-grow">

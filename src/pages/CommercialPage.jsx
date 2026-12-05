@@ -8,11 +8,11 @@ import { COMMERCIAL_PROGRAMS } from '../data/commercialData';
 function getProgramIcon(iconType) {
   switch (iconType) {
     case 'layers':
-      return <LayersIcon className="w-5 h-5 text-neutral-900" />;
+      return <LayersIcon className="size-4 text-neutral-700" />;
     case 'droplets':
-      return <DropletsIcon className="w-5 h-5 text-neutral-900" />;
+      return <DropletsIcon className="size-4 text-neutral-700" />;
     case 'battery':
-      return <BatteryChargingIcon className="w-5 h-5 text-neutral-900" />;
+      return <BatteryChargingIcon className="size-4 text-neutral-700" />;
     default:
       return null;
   }
@@ -25,36 +25,38 @@ export default function CommercialPage() {
   }, []);
 
   return (
-    <div className="max-w-[1400px] mx-auto px-6 md:px-12 pt-20 pb-32">
-      <Link to="/" className="group inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] text-neutral-400 hover:text-neutral-900 mb-12 transition-colors uppercase">
-        <ArrowLeft className="w-3.5 h-3.5" /> Back to home
+    <div className="max-w-[1400px] mx-auto px-6 md:px-12 pt-16 pb-24">
+      <Link to="/" className="inline-flex items-center gap-2 font-mono text-xs text-neutral-500 hover:text-neutral-900 mb-10 transition-colors duration-150">
+        <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden="true" />
+        <span>Back to home</span>
       </Link>
       
-      <header className="max-w-4xl mb-14">
-        <div className="inline-flex items-center gap-2 mb-6 text-[10px] font-bold text-white bg-neutral-900 px-3 py-1 rounded-full uppercase tracking-widest">
-          <Lock className="w-3 h-3" /> Confidential Commercial Portfolio
+      <header className="max-w-3xl mb-16">
+        <div className="inline-flex items-center gap-2 mb-6 font-mono text-xs text-neutral-600">
+          <Lock className="size-4" strokeWidth={1.5} aria-hidden="true" />
+          <span>NDA-Protected Commercial Programs</span>
         </div>
-        <h1 className="text-5xl md:text-7xl font-medium tracking-tight text-neutral-900 mb-8 leading-tight">
+        <h1 className="text-4xl md:text-6xl font-medium text-neutral-900 mb-6 leading-[1.08] text-balance">
           Commercialized &amp; <br /> Mass Produced Projects
         </h1>
-        <p className="text-2xl text-neutral-500 leading-relaxed font-light">
-          Selected commercial programs spanning domestic appliances and institutional hardware. Focused on strategic form ideation, and 1:1 high-fidelity visual mockups. Client identities protected under NDA.
+        <p className="text-lg md:text-xl text-neutral-600 leading-relaxed font-normal text-pretty">
+          Selected commercial programs spanning domestic appliances and institutional hardware. Focused on strategic form ideation and 1:1 physical visual mockups, with client identities protected under NDA.
         </p>
       </header>
 
-      <section className="space-y-24" aria-labelledby="commercial-programs-heading">
+      <section className="space-y-20" aria-labelledby="commercial-programs-heading">
         <h2 id="commercial-programs-heading" className="sr-only">
           Commercial Hardware Programs
         </h2>
         {COMMERCIAL_PROGRAMS.map((prog, pIdx) => (
           <div key={pIdx} className="border-t border-neutral-200 pt-12">
-            <div className="flex items-center gap-3 mb-10">
-              <div className="w-10 h-10 rounded-full bg-neutral-100 flex items-center justify-center">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="size-10 rounded-lg bg-[#f4f4f5] border border-neutral-200 flex items-center justify-center shrink-0">
                 {getProgramIcon(prog.iconType)}
               </div>
               <div>
-                <h3 className="text-2xl md:text-3xl font-medium text-neutral-900">{prog.category}</h3>
-                <span className="text-xs font-mono text-neutral-400 uppercase tracking-wider">{prog.badge}</span>
+                <h3 className="text-xl md:text-2xl font-medium text-neutral-900 text-balance">{prog.category}</h3>
+                <span className="text-xs font-mono text-neutral-500">{prog.badge}</span>
               </div>
             </div>
 
@@ -62,35 +64,35 @@ export default function CommercialPage() {
               {prog.items.map((item, itemIdx) => (
                 <div 
                   key={itemIdx} 
-                  className="bg-neutral-50 rounded-2xl border border-neutral-200/90 overflow-hidden flex flex-col justify-between hover:border-neutral-400 transition-colors duration-300"
+                  className="bg-white rounded-xl border border-neutral-200 overflow-hidden flex flex-col justify-between"
                 >
-                  <div className="w-full aspect-[16/10] md:aspect-[16/9] bg-neutral-200/60 relative overflow-hidden border-b border-neutral-200">
+                  <div className="w-full aspect-[16/10] md:aspect-[16/9] bg-neutral-200 relative overflow-hidden border-b border-neutral-200">
                     <ProjectImage 
                       id={item.imageId} 
                       altText={`${item.title} — Confidential Hardware CAD Architecture`} 
                       priority={pIdx === 0 && itemIdx === 0}
                       className="w-full h-full object-cover filter blur-[6px] scale-105 opacity-80"
                     />
-                    <div className="absolute inset-0 bg-neutral-950/20 backdrop-blur-[2px] flex flex-col items-center justify-center text-center p-4">
-                      <div className="bg-black/80 border border-neutral-700 text-white px-3 py-1.5 rounded-full flex items-center gap-2 font-mono text-[10px] tracking-wider uppercase mb-1">
-                        <EyeOff className="w-3.5 h-3.5 text-neutral-400" />
+                    <div className="absolute inset-0 bg-neutral-950/25 backdrop-blur-[2px] flex flex-col items-center justify-center text-center p-4">
+                      <div className="bg-[#141415]/90 border border-neutral-700 text-[#ededed] px-3 py-1.5 rounded-lg flex items-center gap-2 font-mono text-xs mb-1.5">
+                        <EyeOff className="size-4 text-neutral-400" strokeWidth={1.5} aria-hidden="true" />
                         <span>Confidential Hardware Architecture</span>
                       </div>
-                      <span className="font-mono text-[9px] text-neutral-200">
-                        Sanitized CAD Preview // NDA Protected
+                      <span className="font-mono text-xs text-neutral-200">
+                        Sanitized CAD Preview · NDA Protected
                       </span>
                     </div>
                   </div>
 
-                  <div className="p-8 md:p-10 flex-grow flex flex-col justify-between">
+                  <div className="p-6 md:p-8 flex-grow flex flex-col justify-between">
                     <div>
-                      <span className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2">{item.tag}</span>
-                      <h4 className="text-xl md:text-2xl font-medium text-neutral-900 mb-3">{item.title}</h4>
-                      <p className="text-neutral-600 text-sm leading-relaxed mb-6 font-light">{item.desc}</p>
+                      <span className="font-mono text-xs text-neutral-500 block mb-2">{item.tag}</span>
+                      <h4 className="text-lg md:text-xl font-medium text-neutral-900 mb-3 text-balance">{item.title}</h4>
+                      <p className="text-neutral-600 text-sm leading-relaxed mb-6 font-normal text-pretty">{item.desc}</p>
                     </div>
-                    <div className="flex flex-wrap gap-2 pt-4 border-t border-neutral-200/70">
+                    <div className="flex flex-wrap gap-2 pt-4 border-t border-neutral-200">
                       {item.specs.map((s, i) => (
-                        <span key={i} className="text-[10px] font-bold uppercase tracking-wider bg-white border border-neutral-200 px-2.5 py-1 rounded text-neutral-700">
+                        <span key={i} className="text-xs font-mono bg-[#f4f4f5] border border-neutral-200 px-2.5 py-1 rounded-md text-neutral-700 tabular-nums">
                           {s}
                         </span>
                       ))}
@@ -103,14 +105,14 @@ export default function CommercialPage() {
         ))}
       </section>
       
-      <section className="mt-28 p-12 bg-neutral-900 rounded-3xl text-center flex flex-col items-center" aria-labelledby="walkthrough-heading">
-        <h2 id="walkthrough-heading" className="text-3xl font-medium text-white mb-4">Request Commercial Projects walkthrough</h2>
-        <p className="text-neutral-400 text-base mb-8 max-w-xl font-light">
-          Available for private walk-throughs of Design Process, physical visual mockups, and renders for verified teams.
+      <section className="mt-20 p-8 md:p-12 bg-[#141415] border border-neutral-800 rounded-2xl text-center flex flex-col items-center" aria-labelledby="walkthrough-heading">
+        <h2 id="walkthrough-heading" className="text-2xl md:text-3xl font-medium text-[#ededed] mb-4 text-balance">Request a Commercial Portfolio Walkthrough</h2>
+        <p className="text-[#a1a1a6] text-base mb-8 max-w-xl font-normal text-pretty">
+          Available for private walk-throughs of design process, 1:1 visual mockups, and production renders for hiring teams.
         </p>
         <a 
           href="mailto:design.er.saahi@gmail.com?subject=Confidential%20Portfolio%20Review" 
-          className="bg-white text-neutral-900 px-8 py-3.5 rounded-full font-bold uppercase text-xs tracking-widest hover:bg-neutral-100 active:scale-95 transition-all duration-200"
+          className="bg-[#ededed] text-[#141415] px-6 h-11 inline-flex items-center justify-center rounded-lg font-medium text-sm hover:bg-white active:scale-[0.98] transition-[background-color,transform] duration-150 ease-out"
         >
           Contact for access
         </a>
