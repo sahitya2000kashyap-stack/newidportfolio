@@ -60,7 +60,7 @@ export const HONORS_AND_CREDENTIALS = [
     subtitle: "Dual-Mode Hot Glue Gun Concept Redesign",
     organization: "Yanko Design International",
     period: "2024",
-    link: "https://www.yankodesign.com/2024/09/27/this-modern-glue-gun-concept-is-inspired-by-the-houseware-brand-joseph-joseph/",
+    link: "https://www.yankodesign.com/2024/10/05/glue-gun-concept-gives-the-crafting-tool-a-modern-and-ergonomic-makeover/",
     linkLabel: "yankodesign.com"
   },
   {
