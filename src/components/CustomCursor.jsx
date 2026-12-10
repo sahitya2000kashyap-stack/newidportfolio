@@ -34,7 +34,7 @@ export default function CustomCursor() {
       }
 
       const hovered = Boolean(
-        target.closest('a, button, input, textarea, [role="button"], .cursor-pointer')
+        target.closest('a, button, input, textarea, [role="button"], .cursor-pointer, .cursor-zoom-in')
       );
       setIsHovered(hovered);
       setIsDark(checkIsDark(target));
@@ -114,14 +114,11 @@ export default function CustomCursor() {
           background: #737373;
         }
         @media (pointer: fine) {
-          body {
-            cursor: default;
+          html, body, *, *::before, *::after {
+            cursor: none !important;
           }
-          p, h1, h2, h3, h4, li, code, pre {
-            cursor: text;
-          }
-          .cursor-not-allowed {
-            cursor: not-allowed;
+          iframe {
+            cursor: auto !important;
           }
         }
       `}</style>
@@ -130,7 +127,7 @@ export default function CustomCursor() {
       <div
         ref={dotRef}
         aria-hidden="true"
-        className={`fixed top-0 left-0 pointer-events-none z-50 size-6 -ml-3 -mt-3 flex items-center justify-center transition-opacity duration-150 ${
+        className={`fixed top-0 left-0 pointer-events-none z-[9999] size-6 -ml-3 -mt-3 flex items-center justify-center transition-opacity duration-150 ${
           isVisible ? 'opacity-100' : 'opacity-0'
         }`}
       >
