@@ -27,8 +27,14 @@ export default function CustomCursor() {
       if (!target || target === lastTargetRef.current) return;
       lastTargetRef.current = target;
 
+      if (target.tagName === 'IFRAME') {
+        isVisibleRef.current = false;
+        setIsVisible(false);
+        return;
+      }
+
       const hovered = Boolean(
-        target.closest('a, button, input, textarea, .cursor-pointer')
+        target.closest('a, button, input, textarea, [role="button"], .cursor-pointer')
       );
       setIsHovered(hovered);
       setIsDark(checkIsDark(target));
@@ -36,14 +42,22 @@ export default function CustomCursor() {
 
     let rafId = null;
     const onMouseMove = (e) => {
-      if (!isVisibleRef.current) {
+      const target = e.target;
+      const isOverIframe = target?.tagName === 'IFRAME';
+
+      if (isOverIframe && isVisibleRef.current) {
+        isVisibleRef.current = false;
+        setIsVisible(false);
+        return;
+      }
+
+      if (!isOverIframe && !isVisibleRef.current) {
         isVisibleRef.current = true;
         setIsVisible(true);
       }
 
       lastCoordsRef.current.x = e.clientX;
       lastCoordsRef.current.y = e.clientY;
-      const target = e.target;
 
       if (rafId !== null) cancelAnimationFrame(rafId);
       rafId = requestAnimationFrame(() => {
@@ -100,8 +114,14 @@ export default function CustomCursor() {
           background: #737373;
         }
         @media (pointer: fine) {
-          *, *:before, *:after {
-            cursor: none !important;
+          body {
+            cursor: default;
+          }
+          p, h1, h2, h3, h4, li, code, pre {
+            cursor: text;
+          }
+          .cursor-not-allowed {
+            cursor: not-allowed;
           }
         }
       `}</style>

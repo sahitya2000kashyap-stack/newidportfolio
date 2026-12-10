@@ -1,6 +1,14 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Menu, X, ArrowUpRight, Download } from 'lucide-react';
+import { NavLink, Link } from 'react-router-dom';
+import { Menu, X, Download } from 'lucide-react';
+
+const NAV_ITEMS = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/commercial', label: 'Commercial' },
+  { to: '/playground', label: 'Playground' },
+  { to: '/experiments', label: 'Experiments' },
+  { to: '/about', label: 'About' }
+];
 
 /* --- NAVIGATION --- */
 export default function Navbar() {
@@ -20,31 +28,32 @@ export default function Navbar() {
         
         {/* Desktop Links */}
         <div className="hidden md:flex items-center gap-8">
-          <div className="flex items-center gap-6 text-sm font-normal text-neutral-600">
-            <Link to="/" className="hover:text-neutral-900 transition-colors duration-150">Home</Link>
-            <Link to="/commercial" className="hover:text-neutral-900 transition-colors duration-150">Commercial</Link>
-            <Link to="/playground" className="hover:text-neutral-900 transition-colors duration-150">Playground</Link>
-            <Link to="/experiments" className="hover:text-neutral-900 transition-colors duration-150">Experiments</Link>
-            <Link to="/about" className="hover:text-neutral-900 transition-colors duration-150">About</Link>
-            <a 
-              href="https://www.behance.net/sahityakashyap" 
-              target="_blank" 
-              rel="noreferrer" 
-              className="hover:text-neutral-900 transition-colors duration-150"
-            >
-              Behance
-            </a>
+          <div className="flex items-center gap-6 text-sm font-normal">
+            {NAV_ITEMS.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                className={({ isActive }) =>
+                  `py-1 border-b-2 transition-colors duration-150 ${
+                    isActive
+                      ? 'text-neutral-900 font-medium border-neutral-900'
+                      : 'text-neutral-600 border-transparent hover:text-neutral-900'
+                  }`
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
           </div>
 
           <a 
             href="/assets/Sahitya_Kashyap_Industrial_Design_Resume.pdf" 
-            target="_blank"
-            rel="noopener noreferrer"
-            download
+            download="Sahitya_Kashyap_Industrial_Design_Resume.pdf"
             className="inline-flex items-center gap-2 h-9 px-4 text-sm font-medium bg-neutral-900 text-white rounded-lg hover:bg-neutral-800 active:scale-[0.98] transition-[background-color,transform] duration-150 ease-out"
           >
             <Download className="size-4" strokeWidth={1.5} aria-hidden="true" />
-            <span>Download CV</span>
+            <span>Download Resume</span>
           </a>
         </div>
 
@@ -66,32 +75,30 @@ export default function Navbar() {
       {isOpen && (
         <div id="mobile-nav-menu" className="md:hidden bg-[#fafafa] border-b border-neutral-200 px-6 pt-4 pb-6 shadow-lg">
           <div className="flex flex-col space-y-1 text-sm text-neutral-700">
-            <Link to="/" onClick={closeMenu} className="py-2.5 border-b border-neutral-200/70 hover:text-neutral-900 transition-colors duration-150">Home</Link>
-            <Link to="/commercial" onClick={closeMenu} className="py-2.5 border-b border-neutral-200/70 hover:text-neutral-900 transition-colors duration-150">Commercial Hardware</Link>
-            <Link to="/playground" onClick={closeMenu} className="py-2.5 border-b border-neutral-200/70 hover:text-neutral-900 transition-colors duration-150">Playground</Link>
-            <Link to="/experiments" onClick={closeMenu} className="py-2.5 border-b border-neutral-200/70 hover:text-neutral-900 transition-colors duration-150">Experiments &amp; Tooling</Link>
-            <Link to="/about" onClick={closeMenu} className="py-2.5 border-b border-neutral-200/70 hover:text-neutral-900 transition-colors duration-150">About</Link>
-            <a 
-              href="https://www.behance.net/sahityakashyap" 
-              target="_blank" 
-              rel="noreferrer" 
-              onClick={closeMenu}
-              className="py-2.5 flex items-center justify-between text-neutral-900 font-medium border-b border-neutral-200/70"
-            >
-              <span>Behance Portfolio</span>
-              <ArrowUpRight className="size-4 text-neutral-500" strokeWidth={1.5} aria-hidden="true" />
-            </a>
+            {NAV_ITEMS.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                onClick={closeMenu}
+                className={({ isActive }) =>
+                  `py-2.5 border-b border-neutral-200/70 transition-colors duration-150 ${
+                    isActive ? 'text-neutral-900 font-medium' : 'text-neutral-600 hover:text-neutral-900'
+                  }`
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
             <div className="pt-4">
               <a 
                 href="/assets/Sahitya_Kashyap_Industrial_Design_Resume.pdf" 
-                target="_blank"
-                rel="noopener noreferrer"
-                download
+                download="Sahitya_Kashyap_Industrial_Design_Resume.pdf"
                 onClick={closeMenu}
                 className="w-full h-10 inline-flex items-center justify-center gap-2 text-sm font-medium bg-neutral-900 text-white px-4 rounded-lg hover:bg-neutral-800 active:scale-[0.98] transition-[background-color,transform] duration-150 ease-out"
               >
                 <Download className="size-4" strokeWidth={1.5} aria-hidden="true" />
-                <span>Download CV</span>
+                <span>Download Resume</span>
               </a>
             </div>
           </div>

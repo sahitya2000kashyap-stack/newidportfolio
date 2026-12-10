@@ -6,17 +6,17 @@ import { ALL_PROJECTS } from '../data/projectsData';
 const STATIC_ROUTE_META = {
   '/': {
     title: 'Sahitya Kashyap | Industrial Designer',
-    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks CAD, toolmaking DFM, and CMF.',
+    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks engineering, manufacturing-ready molds, and material finishes.',
     canonical: '/'
   },
   '/index.html': {
     title: 'Sahitya Kashyap | Industrial Designer',
-    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks CAD, toolmaking DFM, and CMF.',
+    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks engineering, manufacturing-ready molds, and material finishes.',
     canonical: '/'
   },
   '/index': {
     title: 'Sahitya Kashyap | Industrial Designer',
-    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks CAD, toolmaking DFM, and CMF.',
+    description: 'Portfolio of Sahitya Kashyap, Industrial Designer at Future Factory. Specializing in consumer appliances, SolidWorks engineering, manufacturing-ready molds, and material finishes.',
     canonical: '/'
   },
   '/about': {
@@ -36,12 +36,12 @@ const STATIC_ROUTE_META = {
   },
   '/playground': {
     title: 'Design Playground & Visual CAD Lab | Sahitya Kashyap',
-    description: 'Visual archive of unconstrained Blender CAD experiments, clay ergonomic models, rapid CMF studies, and generative Grasshopper iterations by Sahitya.',
+    description: 'Visual archive of unconstrained Blender 3D experiments, clay ergonomic models, rapid material studies, and generative Grasshopper iterations by Sahitya.',
     canonical: '/playground'
   },
   '/personal': {
     title: 'Design Playground & Visual CAD Lab | Sahitya Kashyap',
-    description: 'Visual archive of unconstrained Blender CAD experiments, clay ergonomic models, rapid CMF studies, and generative Grasshopper iterations by Sahitya.',
+    description: 'Visual archive of unconstrained Blender 3D experiments, clay ergonomic models, rapid material studies, and generative Grasshopper iterations by Sahitya.',
     canonical: '/playground'
   },
   '/experiments': {
@@ -54,19 +54,19 @@ const STATIC_ROUTE_META = {
 const PROJECT_ROUTE_META = {
   'joseph-joseph': {
     title: 'Joseph Joseph Glue Gun — Kinematics | Sahitya Kashyap',
-    description: 'Dual-mode hot glue gun concept redesign featuring rotating kinematic transformation, functional material ergonomics, and Joseph Joseph houseware CMF.'
+    description: 'Dual-mode hot glue gun concept redesign featuring rotating mechanical transformation, functional material ergonomics, and Joseph Joseph houseware finishes.'
   },
   'coordinate-war': {
     title: 'Coordinate War — Mechanical Toy Game | Sahitya Kashyap',
-    description: 'Mechanical tabletop game featuring rack-and-pinion turret kinematics, spring projectile firing, and DFM sheet-metal nesting by Sahitya Kashyap.'
+    description: 'Mechanical tabletop game featuring rack-and-pinion turret motion, spring projectile firing, and flat sheet-metal nesting by Sahitya Kashyap.'
   },
   'moodi': {
     title: 'MOODI Lamp — Algorithmic Lighting | Sahitya Kashyap',
     description: 'Domestic ambient luminaire with Grasshopper fluting, non-planar injection mold parting lines, and tactile knurled potentiometer control.'
   },
   'scotch': {
-    title: 'One Hand Scotch Tape Dispenser — CMF | Sahitya Kashyap',
-    description: 'Dual-mode handheld and desktop tape dispenser featuring slide-to-hinge spool mechanics, high-gloss CMF specularity, and one-hand cut ergonomics.'
+    title: 'One Hand Scotch Tape Dispenser — Materials & Finishes | Sahitya Kashyap',
+    description: 'Dual-mode handheld and desktop tape dispenser featuring slide-to-hinge spool mechanics, high-gloss finish studies, and one-hand cut ergonomics.'
   }
 };
 
@@ -99,7 +99,7 @@ export default function MetaUpdater() {
       if (project) {
         updateMetaTags({
           title: `${project.title.slice(0, 32)} | Sahitya Kashyap`,
-          description: (project.tagline || `Industrial design case study on ${project.title} by Sahitya Kashyap, focusing on DFM, CAD, and CMF engineering.`).slice(0, 155),
+          description: (project.tagline || `Industrial design case study on ${project.title} by Sahitya Kashyap, focusing on manufacturability, materials, and product engineering.`).slice(0, 155),
           canonical: `/project/${slug}`,
           ogType: 'article'
         });

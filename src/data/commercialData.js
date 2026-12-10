@@ -6,52 +6,52 @@ export const COMMERCIAL_PROGRAMS = [
     items: [
       {
         title: "Dual-Function Utility Stool & Cleaning Bucket System",
-        tag: "Aesthetics & Anthropometric Seating",
-        desc: "Architected a dual-purpose sanitary domestic stool-cum-bucket meeting high-volume injection constraints. Features structural load-bearing rib matrices, quick single-pull tooling, and stackable container logistics.",
+        tag: "Ergonomic Seating & Dual-Bucket Utility",
+        desc: "Designed a dual-purpose domestic stool and cleaning bucket engineered for high-volume plastic molding, using structural ribs, single-pull mold geometry, and 4:1 shipping stackability.",
         imageId: "commercial-stool-bucket-system",
         specs: [
           "Total Plastic Weight: 674g – 693g",
-          "Dual Water Chamber: 6L+6L",
+          "Dual Water Chamber: 6L + 6L",
           "Stacking Nesting Ratio: 4:1",
-          "Tooling: 2-Part Single-Pull Core & Cavity"
+          "Tooling: Single-Pull Two-Part Mold"
         ]
       }
     ]
   },
   {
     category: "Heavy-Duty Institutional & Commercial Water Systems",
-    badge: "Commercial High End Water Purifiers",
+    badge: "Commercial High-End Water Purifiers",
     iconType: "droplets",
     items: [
       {
         title: "High-Capacity Institutional Floor-Standing Purification Station",
-        tag: "Industrial Canteen & Enterprise Architecture",
-        desc: "Designed an industrial-scale standing RO purification station for high-footfall institutions, canteens, and enterprise workspaces. Multi-bay maintenance access and insulated foam tanks.",
+        tag: "Canteen & Workplace Hardware",
+        desc: "Designed an industrial-scale standing water purification station for high-footfall canteens and workplaces, with multi-bay service access and insulated foam tanks.",
         imageId: "commercial-standing-ro-purifier",
         specs: [
-          "Heavy-Duty 1.5mm CRCA Metal Enclosure",
-          "Insulated Foam Infill Tank Enclosure",
+          "1.5mm Powder-Coated Sheet Steel Body",
+          "Insulated Foam Tank Enclosure",
           "Modular Pump & Filter Bay",
-          "1:1 Physical Visual Mockup Validated"
+          "1:1 Physical Mockup Validated"
         ]
       }
     ]
   },
   {
     category: "Power & Domestic Energy Storage Hardware",
-    badge: "Structural CMF & Parametric Surface Texture",
+    badge: "Finish Strategy & Parametric Surface Texture",
     iconType: "battery",
     items: [
       {
         title: "Domestic Inverter Battery Enclosure & Texture Study",
-        tag: "Parametric Surface Texture & Heavy-Duty Load Linkages",
-        desc: "Re-Designed heavy 150 Ah tall-tubular inverter battery housings into a modern domestic hardware asset with aerated stiffness dimples and dual rope pivot handles.",
+        tag: "Algorithmic Texture & Heavy-Duty Handles",
+        desc: "Redesigned 150 Ah tall-tubular inverter battery housings into a cleaner household enclosure with airflow-ventilated stiffening dimples and dual rope pivot handles.",
         imageId: "commercial-inverter-battery-housing",
         specs: [
           "High-Impact Polypropylene Shell",
-          "Parametric Dimple Aerated Grid",
+          "Ventilated Dimple Stiffening Grid",
           "Dual Rope Pivot Carrying Handles",
-          "Integrated Terminal Shrouds"
+          "Integrated Terminal Guards"
         ]
       }
     ]

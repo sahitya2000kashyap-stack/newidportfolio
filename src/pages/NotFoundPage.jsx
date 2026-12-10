@@ -38,7 +38,7 @@ export default function NotFoundPage() {
             <Home className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
             <div>
               <span className="font-medium text-neutral-900 block">Home</span>
-              <span className="text-neutral-500 text-xs">Featured projects</span>
+              <span className="text-neutral-600 text-xs">Featured projects</span>
             </div>
           </Link>
 
@@ -49,7 +49,18 @@ export default function NotFoundPage() {
             <Compass className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
             <div>
               <span className="font-medium text-neutral-900 block">Commercial</span>
-              <span className="text-neutral-500 text-xs">Hardware programs</span>
+              <span className="text-neutral-600 text-xs">Production programs</span>
+            </div>
+          </Link>
+
+          <Link 
+            to="/playground" 
+            className="p-4 bg-white hover:bg-neutral-50 rounded-xl border border-neutral-200 hover:border-neutral-400 transition-colors duration-150 flex items-center gap-3 group"
+          >
+            <Compass className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
+            <div>
+              <span className="font-medium text-neutral-900 block">Playground</span>
+              <span className="text-neutral-600 text-xs">Form &amp; material archive</span>
             </div>
           </Link>
 
@@ -60,7 +71,18 @@ export default function NotFoundPage() {
             <Wrench className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
             <div>
               <span className="font-medium text-neutral-900 block">Experiments</span>
-              <span className="text-neutral-500 text-xs">ID RenderFlo</span>
+              <span className="text-neutral-600 text-xs">ID RenderFlo add-on</span>
+            </div>
+          </Link>
+
+          <Link 
+            to="/about" 
+            className="p-4 bg-white hover:bg-neutral-50 rounded-xl border border-neutral-200 hover:border-neutral-400 transition-colors duration-150 flex items-center gap-3 group"
+          >
+            <Compass className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
+            <div>
+              <span className="font-medium text-neutral-900 block">About</span>
+              <span className="text-neutral-600 text-xs">Background &amp; CV</span>
             </div>
           </Link>
 
@@ -71,7 +93,7 @@ export default function NotFoundPage() {
             <Mail className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
             <div>
               <span className="font-medium text-neutral-900 block">Contact</span>
-              <span className="text-neutral-500 text-xs">Direct inquiry</span>
+              <span className="text-neutral-600 text-xs">Direct email</span>
             </div>
           </a>
         </div>

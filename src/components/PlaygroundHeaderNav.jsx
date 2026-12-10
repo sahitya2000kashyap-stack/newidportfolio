@@ -28,7 +28,7 @@ export default function PlaygroundHeaderNav() {
           }`}
         >
           <Grid2x2 className="size-4" strokeWidth={1.5} aria-hidden="true" />
-          <span>Visual Lab</span>
+          <span>Playground</span>
         </Link>
         <Link
           to="/experiments"

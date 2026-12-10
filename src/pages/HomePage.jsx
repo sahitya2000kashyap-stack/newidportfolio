@@ -31,7 +31,7 @@ export default function HomePage() {
             </h1>
             
             <p className="text-lg md:text-xl text-neutral-600 max-w-2xl leading-relaxed font-normal text-pretty">
-              Industrial designer translating human behavior into production hardware. Backed by four years of Tool &amp; Die training, I work across form development, ergonomics, and CMF so designs survive high-volume manufacturing.
+              Industrial designer translating human behavior into production hardware. Backed by four years of Tool &amp; Die training, I work across product form, ergonomics, and materials &amp; finishes so designs survive high-volume manufacturing.
             </p>
           </div>
 
@@ -55,7 +55,7 @@ export default function HomePage() {
                         <span className="animate-ping motion-reduce:animate-none absolute inline-flex size-full rounded-full bg-orange-400 opacity-75"></span>
                         <span className="relative inline-flex rounded-full size-2 bg-orange-500"></span>
                       </span>
-                      <span>Currently learning &amp; building</span>
+                      <span>Published Extension · v3.3.0</span>
                     </span>
                     <ArrowUpRight className="size-4 text-neutral-400 group-hover:text-white transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
                   </div>
@@ -65,7 +65,7 @@ export default function HomePage() {
                   </h2>
 
                   <p className="text-xs text-[#a1a1a6] font-normal mt-1.5 leading-relaxed text-pretty">
-                    Blender extension for STEP and Rhino CAD import, studio camera docks, and HDRI pin lighting
+                    Blender add-on for native 3D CAD import, studio camera presets, and click-to-aim lighting
                   </p>
                 </div>
               </div>
@@ -75,7 +75,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* SECTION 1: 2026 FLAGSHIP PROJECTS */}
+      {/* SECTION 1: 2026 FLAGSHIP PROJECTS (Keep blurred/locked until finished) */}
       <section id="work" className="max-w-[1400px] mx-auto px-6 md:px-12 pb-24">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-10 border-b border-neutral-200 pb-4 w-full">
           <div className="flex items-center gap-3">
@@ -87,7 +87,7 @@ export default function HomePage() {
             </h2>
           </div>
           <span className="text-xs font-mono text-neutral-500 self-end sm:self-auto shrink-0">
-            Personal WIP 
+            In development
           </span>
         </div>
 
@@ -108,10 +108,10 @@ export default function HomePage() {
                 <div className="absolute inset-0 bg-neutral-900/10 backdrop-blur-[2px] flex flex-col items-center justify-center p-6 text-center">
                   <div className="bg-[#141415]/90 border border-neutral-700 text-[#ededed] px-3 py-1.5 rounded-lg flex items-center gap-2 font-mono text-xs mb-1.5">
                     <Lock className="size-3.5 text-orange-400" strokeWidth={1.5} aria-hidden="true" />
-                    <span>{idx === 0 ? "High-CADR Air Filtration" : "Thermal Espresso Machine"}</span>
+                    <span>{idx === 0 ? "High-Airflow Air Purifier" : "Thermal Espresso Machine"}</span>
                   </div>
                   <span className="font-mono text-xs text-neutral-800">
-                    {idx === 0 ? "Tooling DFM & Acoustics · 2026" : "Kinematics & Precision CMF · 2026"}
+                    {idx === 0 ? "Mold Engineering & Acoustics · 2026" : "Mechanical Motion & Finishes · 2026"}
                   </span>
                 </div>
               </div>
@@ -184,71 +184,73 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Cross-Page Navigation Cards */}
+      {/* Cross-Page Navigation Directory */}
       <section className="max-w-[1400px] mx-auto px-6 md:px-12 pb-24" aria-labelledby="cross-page-heading">
-        <h2 id="cross-page-heading" className="sr-only">
-          Explore Dossiers, Visual Lab &amp; Background
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <Link 
-            to="/commercial" 
-            className="group flex flex-col justify-between bg-white border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-colors duration-150"
-          >
-            <div>
-              <div className="inline-flex items-center gap-2 mb-3 text-neutral-600">
-                <Lock className="size-4" strokeWidth={1.5} aria-hidden="true" />
-                <span className="font-mono text-xs">Sanitized Dossier</span>
+        <div className="border-t border-neutral-200 pt-12">
+          <h2 id="cross-page-heading" className="text-sm font-medium text-neutral-900 mb-6">
+            More Work &amp; Background
+          </h2>
+          <div className="divide-y divide-neutral-200 border-y border-neutral-200 bg-white rounded-xl overflow-hidden">
+            <Link 
+              to="/commercial" 
+              className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 hover:bg-neutral-50 transition-colors duration-150"
+            >
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-2 text-neutral-600 font-mono text-xs">
+                  <Lock className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
+                  <span>Protected Programs</span>
+                </div>
+                <h3 className="text-lg font-medium text-neutral-900 text-balance">Commercial Hardware</h3>
+                <p className="text-neutral-600 text-sm max-w-xl text-pretty">
+                  Mass-produced domestic cleaning tools, institutional water stations, and home energy enclosures.
+                </p>
               </div>
-              <h3 className="text-lg font-medium text-neutral-900 mb-2 text-balance">Commercial Hardware</h3>
-              <p className="text-neutral-600 text-sm leading-relaxed mb-6 font-normal text-pretty">
-                High-volume commercial programs spanning dual-mode cleaning equipment, institutional water systems, and domestic appliances.
-              </p>
-            </div>
-            <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900">
-              <span>Commercial Dossier</span>
-              <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
-            </div>
-          </Link>
+              <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900 shrink-0">
+                <span>View programs</span>
+                <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
+              </div>
+            </Link>
 
-          <Link 
-            to="/playground" 
-            className="group flex flex-col justify-between bg-white border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-colors duration-150"
-          >
-            <div>
-              <div className="inline-flex items-center gap-2 mb-3 text-neutral-600">
-                <Grid2x2 className="size-4" strokeWidth={1.5} aria-hidden="true" />
-                <span className="font-mono text-xs">Visual Lab</span>
+            <Link 
+              to="/playground" 
+              className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 hover:bg-neutral-50 transition-colors duration-150"
+            >
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-2 text-neutral-600 font-mono text-xs">
+                  <Grid2x2 className="size-3.5" strokeWidth={1.5} aria-hidden="true" />
+                  <span>28 Studies</span>
+                </div>
+                <h3 className="text-lg font-medium text-neutral-900 text-balance">Design Playground</h3>
+                <p className="text-neutral-600 text-sm max-w-xl text-pretty">
+                  Physical clay studies, 3D lighting tests, sheet-metal nesting, and algorithmic texture experiments.
+                </p>
               </div>
-              <h3 className="text-lg font-medium text-neutral-900 mb-2 text-balance">Design Playground</h3>
-              <p className="text-neutral-600 text-sm leading-relaxed mb-6 font-normal text-pretty">
-                Multi-aspect archive of Blender CAD studies, physical clay mockups, and material explorations.
-              </p>
-            </div>
-            <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900">
-              <span>Explore Visual Lab</span>
-              <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
-            </div>
-          </Link>
+              <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900 shrink-0">
+                <span>Browse studies</span>
+                <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
+              </div>
+            </Link>
 
-          <Link 
-            to="/about" 
-            className="group flex flex-col justify-between bg-white border border-neutral-200 rounded-xl p-6 hover:border-neutral-900 transition-colors duration-150"
-          >
-            <div>
-              <div className="inline-flex items-center gap-2 mb-3 text-neutral-600">
-                <GraduationCapIcon className="size-4" />
-                <span className="font-mono text-xs">Background</span>
+            <Link 
+              to="/about" 
+              className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 hover:bg-neutral-50 transition-colors duration-150"
+            >
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-2 text-neutral-600 font-mono text-xs">
+                  <GraduationCapIcon className="size-3.5" />
+                  <span>Experience &amp; Credentials</span>
+                </div>
+                <h3 className="text-lg font-medium text-neutral-900 text-balance">About Sahitya</h3>
+                <p className="text-neutral-600 text-sm max-w-xl text-pretty">
+                  DTU B.Des, DITE 4-year Tool &amp; Die diploma, Offsite Pro Chicago, SolidWorks CSWP certification, and work history.
+                </p>
               </div>
-              <h3 className="text-lg font-medium text-neutral-900 mb-2 text-balance">About Sahitya</h3>
-              <p className="text-neutral-600 text-sm leading-relaxed mb-6 font-normal text-pretty">
-                B.Des from DTU, Offsite Pro Chicago, CSWP Certified, Blender 3D, and Future Factory experience.
-              </p>
-            </div>
-            <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900">
-              <span>Read Profile</span>
-              <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
-            </div>
-          </Link>
+              <div className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-900 shrink-0">
+                <span>Read profile</span>
+                <ArrowUpRight className="size-4 text-neutral-500 group-hover:text-neutral-900 transition-colors duration-150" strokeWidth={1.5} aria-hidden="true" />
+              </div>
+            </Link>
+          </div>
         </div>
       </section>
     </div>

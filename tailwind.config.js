@@ -11,15 +11,16 @@ export default {
         mono: ['"JetBrains Mono"', 'monospace'],
       },
       colors: {
-        industrial: {
-          950: '#090c10',
-          900: '#0f141c',
-          850: '#151b26',
-          800: '#1d2535',
-          700: '#2d384e',
-          accent: '#f97316',
-          cyan: '#06b6d4',
-        }
+        canvas: '#fafafa',
+        ink: '#171717',
+        workshop: {
+          950: '#141415',
+          900: '#19191b',
+          850: '#232325',
+          text: '#ededed',
+          muted: '#a1a1a6',
+        },
+        accent: '#f97316',
       }
     },
   },

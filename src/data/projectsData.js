@@ -1,14 +1,14 @@
 /* --- FULL DATA REPOSITORY --- */
 export const FLAGSHIP_2026_PROJECTS = [
   {
-    slug: "In Development",
+    slug: "cadr-air-purifier",
     title: "In Development",
-    tagline: "High-CADR Domestic Filtration Architecture & Tooling DFM",
+    tagline: "High-Airflow Domestic Purifier & Mold Engineering Study",
     client: "Industrial Mass-Production Appliance Study",
     timeline: "2026 Flagship",
     date: "2026",
     category: "Consumer Appliance",
-    badge: "PRODUCTION ID / INJECTION DFM",
+    badge: "PRODUCTION ID / INJECTION MOLDING",
     thumbId: "thumb-cadr-air-filtration",
     heroId: "cadr-air-filtration-hero",
     heroAspectClass: "aspect-[16/10] md:aspect-[16/9] lg:aspect-[16/9]",
@@ -16,18 +16,18 @@ export const FLAGSHIP_2026_PROJECTS = [
       {
         type: "text_top_image_bottom",
         tag: "ACOUSTICS & ARCHITECTURE",
-        title: "Aero-Acoustic Louvre Topology & Air Vortex CFD",
-        desc: "Domestic purifiers generate unbearable high-pitch motor whistle at high CADR settings. Iterated 12 blade sweep angles to smooth turbulent intake vortices, yielding a 4.2 dB drop in motor whine.",
+        title: "Aero-Acoustic Louvre Topology & Airflow Simulation (CFD)",
+        desc: "Domestic purifiers generate unbearable high-pitch motor whistle at maximum airflow settings. Iterated 12 blade sweep angles to smooth turbulent intake vortices, yielding a 4.2 dB drop in motor whine.",
         imageId: "cadr-impeller-cfd-pressure",
-        caption: "Centrifugal Aero-Impeller CFD Pressure Gradient Analysis",
+        caption: "Centrifugal Fan Airflow Simulation & Pressure Gradient Analysis",
         aspectClass: "aspect-[16/9]",
         fitMode: "object-cover"
       },
       {
         type: "text_left_image_right",
-        tag: "TOOLING DFM REALIZATION",
-        title: "2-Part Shell Tooling & Side Lifter Mitigation",
-        desc: "Applied a uniform 2.2mm nominal wall thickness with internal structural flow ribs, keeping the exterior strictly toolable on a single-pull straight-action core and cavity mold.",
+        tag: "MOLD & MANUFACTURING",
+        title: "2-Part Shell Tooling & Avoiding Side-Action Molds",
+        desc: "Applied a uniform 2.2mm nominal wall thickness with internal structural ribs, keeping the exterior strictly moldable on a single-pull straight-action two-part mold.",
         imageId: "cadr-chassis-rib-architecture",
         caption: "Split Chassis Rib Architecture & Bayonet Filter Latch",
         aspectClass: "aspect-[16/10]",
@@ -35,7 +35,7 @@ export const FLAGSHIP_2026_PROJECTS = [
       }
     ],
     heroMetrics: [
-      { label: "CADR Output", val: "450 m³/h" },
+      { label: "Airflow Output (CADR)", val: "450 m³/h" },
       { label: "Acoustics", val: "< 24 dB(A)" },
       { label: "Filter Swapping", val: "Magnetic Latch" },
       { label: "Year", val: "2026" }
@@ -43,18 +43,18 @@ export const FLAGSHIP_2026_PROJECTS = [
     specs: {
       material: "Matte Polypropylene (PP) Copolymer + Anodized Aluminum Handle Rail",
       finish: "Mold-Tech MT-11020 Fine Grain on main housing; high-polish chamfers",
-      tooling: "Single-pull straight-action core & cavity mold with minimal slide action",
-      software: "SolidWorks, Blender (Form Concepting & Cycles Shading), KeyShot, Flow Simulation CFD"
+      tooling: "Single-pull straight-action two-part mold with minimal side action",
+      software: "SolidWorks, Blender (Form Concepting & Studio Shading), KeyShot, Airflow Simulation (CFD)"
     }
   },
   {
-    slug: "In Development",
+    slug: "thermal-espresso",
     title: "In Development",
-    tagline: "Ultra-Compact Domestic Thermal Architecture & Precision CMF",
+    tagline: "Ultra-Compact Thermal Espresso Machine & Material Finish Study",
     client: "Kinematics & Premium Hardware Build",
     timeline: "2026 Flagship",
     date: "2026",
-    category: "Hardware & CMF",
+    category: "Hardware & Materials",
     badge: "KINEMATICS / DIE-CAST & STAINLESS",
     thumbId: "thumb-thermal-espresso-machine",
     heroId: "thermal-espresso-machine-hero",
@@ -105,15 +105,15 @@ export const ARCHIVE_PROJECTS = [
     client: "Personal Brand Translation Project",
     timeline: "8 Weeks",
     date: "2024",
-    category: "Ergonomics & CMF",
-    badge: "BRAND DNA / KINEMATICS",
+    category: "Ergonomics & Materials",
+    badge: "BRAND LANGUAGE / KINEMATICS",
     thumbId: "thumb-joseph-joseph-glue-gun",
     heroId: "glue-gun-hero",
     heroAspectClass: "aspect-[16/10] md:aspect-[16/9] lg:aspect-[16/9]",
     metaHeader: {
       timeline: "8 Weeks",
       client: "Personal Brand Translation Project",
-      focus: "Brand Language, CMF, Ergonomics & Kinematics"
+      focus: "Brand Language, Material Finish, Ergonomics & Mechanical Motion"
     },
     deckBlocks: [
       {
@@ -122,7 +122,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Joseph Joseph: Problem Solved / Buy Once. Buy Well.",
         desc: "Joseph Joseph design philosophy keeps functionality at the heart of everything. Starting by identifying an everyday problem and devising durable, beautiful solutions following circular economy principles.",
         imageId: "glue-gun-brand-manifesto",
-        caption: "Slide 46: Functional Innovation & Material Quality Manifesto",
+        caption: "Functional Innovation & Material Quality Manifesto",
         aspectClass: "aspect-[4/3] md:aspect-[4/3] lg:aspect-[4/3]",
         fitMode: "object-contain bg-white"
       },
@@ -132,7 +132,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Deconstructing Design Language Markers",
         desc: "Analyzed design hallmarks: functional material separation to divide visual weight, analogous color palettes with neutral contrast, clean flush transitions between materials, and soft geometric forms.",
         imageId: "glue-gun-brand-dna-analysis",
-        caption: "Slide 47: Comprehensive Visual Brand Language & CMF Analysis Matrix",
+        caption: "Visual Brand Language & Color-Material-Finish Analysis Matrix",
         aspectClass: "aspect-[16/6]",
         fitMode: "object-contain bg-white"
       },
@@ -142,7 +142,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Ergonomic Pain Points Mind Map & Market Positioning",
         desc: "Mapped user personas (DIY enthusiasts, electronics crafters) against functional requirements: preventing burn hazards, dual grip modes, thermal indication, and anti-drool protection.",
         imageId: "glue-gun-ergonomic-pain-points",
-        caption: "Slide 49: Extensive Mind Map Connecting Functionality, CMF & Ergonomics",
+        caption: "Mind Map Connecting Functionality, Material Finish & Ergonomics",
         aspectClass: "aspect-[16/8] md:aspect-[20/8]",
         fitMode: "object-contain bg-white"
       },
@@ -152,7 +152,7 @@ export const ARCHIVE_PROJECTS = [
         title: "5 Critical Hot-Glue Gun Pain Points",
         desc: "1. Not meant for precision micro-work. 2. Some controls need two hands. 3. Not knowing when it's ready. 4. Frequent turning on/off. 5. Molten adhesive drools during idle rests.",
         imageId: "glue-gun-problem-breakdown",
-        caption: "Slide 50: Step-by-Step Problem Identification & Hand Interaction Studies",
+        caption: "Step-by-Step Problem Identification & Hand Interaction Studies",
         aspectClass: "aspect-[21/8] md:aspect-[26/8]",
         fitMode: "object-contain bg-white"
       },
@@ -189,7 +189,7 @@ export const ARCHIVE_PROJECTS = [
       {
         type: "pure_render_spread",
         imageId: "glue-gun-cmf-inspiration-board",
-        caption: "CMF Inspiration Board",
+        caption: "Color, Material & Finish Inspiration Board",
         aspectClass: "aspect-[16/9] md:aspect-[21/10]",
         fitMode: "object-cover"
       },
@@ -240,7 +240,7 @@ export const ARCHIVE_PROJECTS = [
     timeline: "2 Months",
     date: "2023",
     category: "Toy Design",
-    badge: "TOY ARCHITECTURE / LOW-CAPEX DFM",
+    badge: "TOY ARCHITECTURE / LOW-COST TOOLING",
     thumbId: "thumb-coordinate-war-toy",
     heroId: "coordinate-war-hero",
     heroAspectClass: "aspect-[16/9] md:aspect-[21/9.5] lg:aspect-[21/9.5]",
@@ -256,7 +256,7 @@ export const ARCHIVE_PROJECTS = [
         quote: "Toys are more interactive now. A lot of them take the imagination out of it. Action figures used to have a little plastic gun, now they have this HUGE oversized gun that actually fires projectiles. Or everything has lights, and sounds... kinda takes the creativity out of it.",
         quoteAuthor: "Parent Interview (Male, 42, children aged 5, 8)",
         insights: [
-          { label: "Low Initial Investment", text: "Zero injection molded parts to avoid heavy upfront tooling CAPEX." },
+          { label: "Low Initial Investment", text: "Zero plastic injection molding to avoid high upfront mold costs." },
           { label: "Easy to Understand, Hard to Master", text: "Simpler toys with progressive mastery are significantly more desirable." },
           { label: "Satisfying Physical UX", text: "Physical reset actions create a high-engagement loop." },
           { label: "State of Flow", text: "Correct challenge balance puts children into focused flow." }
@@ -268,7 +268,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Finding Opportunities in STEAM Curricula",
         desc: "Mapped intersections between classic games (Pinball, Carrom) and childhood behaviors (spatial reasoning, 2D maps, trajectory angles) to anchor Cartesian coordinate math in physical play.",
         imageId: "coordinate-war-steam-opportunity-tree",
-        caption: "Slide 21: Opportunity Tree Across Science, Math & Spatial Reasoning",
+        caption: "Opportunity Tree Across Science, Math & Spatial Reasoning",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-contain bg-white"
       },
@@ -278,7 +278,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Mechanism Explorations & Trajectory Linkages",
         desc: "Explored 3 concepts: Concept #1 Slider linkages, Concept #2 Light ray angles, and Concept #3 Rotating Turret Linkages. Concept #3 was selected for its direct tactile feedback.",
         imageId: "coordinate-war-mechanism-ideation",
-        caption: "Slide 23: Mechanism Ideation Sheets & Aiming Detent Concepts",
+        caption: "Mechanism Ideation Sheets & Aiming Snap-Detent Concepts",
         aspectClass: "aspect-[4/3]",
         fitMode: "object-contain bg-white"
       },
@@ -288,7 +288,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Prototype Evolution & Structural Assembly",
         desc: "Iterated through 4 functional working mockups to test friction fit tab-and-slot joints, 180° rotational turret tolerances, and consistent marble launch trajectories.",
         imageId: "coordinate-war-prototype-assembly",
-        caption: "Slide 25: Production Laser-Cut Assembly & Integrated Score Board",
+        caption: "Production Laser-Cut Assembly & Integrated Score Board",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-cover"
       },
@@ -298,7 +298,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Plan View Coordinate Grid: (X, Y) Numerical Trajectory Layout",
         desc: "Calculated layout of 16 precision drop holes marked with discrete Cartesian indices (1,1 to 4,4), calibrated directly to dice roll probability matrices.",
         imageId: "coordinate-war-grid-plan-view",
-        caption: "Slide 27: Top-Down Plan View Numerical Grid Map",
+        caption: "Top-Down Plan View Numerical Grid Map",
         aspectClass: "aspect-[16/9]",
         fitMode: "object-contain bg-neutral-900"
       },
@@ -308,7 +308,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Play! Throw the Dice, Aim & Shoot, Record Score",
         desc: "Step 1: Throw the coordinate dice -> Step 2: Calculate the coordinate intersection, orient the mechanical turret angle, aim & shoot -> Step 3: Record score on friction-fit sliding markers.",
         imageId: "coordinate-war-gameplay-steps",
-        caption: "Slide 28: Interactive Gameplay Flow & Tactile Scoring Steps",
+        caption: "Interactive Gameplay Flow & Tactile Scoring Steps",
         aspectClass: "aspect-[16/8] md:aspect-[21/8]",
         fitMode: "object-contain bg-white"
       },
@@ -347,19 +347,19 @@ export const ARCHIVE_PROJECTS = [
   {
     slug: "moodi",
     title: "MOODI Lamp",
-    tagline: "Algorithmic Lighting & Tooling DFM Exploration",
+    tagline: "Algorithmic Lighting & Manufacturing Exploration",
     client: "Skill Demonstration Project",
     timeline: "Independent Build",
     date: "2024",
     category: "Computational Design",
-    badge: "COMPUTATIONAL ID / AM + INJECTION",
+    badge: "COMPUTATIONAL DESIGN / 3D PRINT + MOLDING",
     thumbId: "thumb-moodi-algorithmic-lamp",
     heroId: "moodi-lamp-hero",
     heroAspectClass: "aspect-[16/9] md:aspect-[21/10] lg:aspect-[21/10]",
     metaHeader: {
       timeline: "Independent Build",
       client: "Skill Demonstration Project",
-      focus: "Computational Design, DFM Tooling, Physical Firmware"
+      focus: "Algorithmic Geometry, Injection Molding & Electronics"
     },
     deckBlocks: [
       {
@@ -372,7 +372,7 @@ export const ARCHIVE_PROJECTS = [
         ],
         personalGoals: [
           { label: "Tooling & Manufacturing", text: "Designing with injection constraints to turn limitations into creative details." },
-          { label: "Computational Design", text: "Leveraging GhPython algorithms for seamless single-wall 3D printing." }
+          { label: "Computational Design", text: "Using Grasshopper scripting for continuous single-wall 3D printing." }
         ]
       },
       {
@@ -381,27 +381,27 @@ export const ARCHIVE_PROJECTS = [
         title: "20+ Form Silhouette Iterations",
         desc: "Explored varied profiles balancing minimal geometry with inviting analog affordances.",
         imageId: "moodi-lamp-silhouette-iterations",
-        caption: "Slide 31: 20+ Silhouette Explorations Balancing Base and Diffuser Ratios",
+        caption: "20+ Silhouette Explorations Balancing Base and Diffuser Ratios",
         aspectClass: "aspect-[21/9] md:aspect-[26/9]",
         fitMode: "object-contain bg-white"
       },
       {
         type: "thin_horizontal_strip",
-        tag: "EVALUATION & PARTING LINES",
-        title: "Concept Evaluation & Parting Line Innovation",
-        desc: "Evaluated 3 concepts. Chose the split configuration with angled dial bosses, designing a non-planar 3D parting line to demold the bosses without costly side-actions.",
+        tag: "EVALUATION & MOLD SEAMS",
+        title: "Concept Evaluation & Curved Mold Seam Design",
+        desc: "Evaluated 3 concepts. Chose the split configuration with angled dial bosses, shaping a curved 3D mold seam so parts eject cleanly without costly sliding mold mechanisms.",
         imageId: "moodi-lamp-parting-line-study",
-        caption: "Slide 32: Evaluating Form, Affordance & Line-of-Draw Demold Constraints",
+        caption: "Evaluating Form, Affordance & Mold Opening Constraints",
         aspectClass: "aspect-[21/9] md:aspect-[26/9]",
         fitMode: "object-contain bg-white"
       },
       {
         type: "text_top_image_bottom",
-        tag: "DFM SECTION DRAFT",
-        title: "Development Sketch & Tooling Architecture",
-        desc: "Engineered single-wall spiral vase mode for the shade, quick-draw threads, and draft angles for injection molding.",
+        tag: "MANUFACTURING SECTION",
+        title: "Development Sketch & Mold Architecture",
+        desc: "Engineered single-wall spiral 3D printing for the shade, quick-draw threads, and draft angles for plastic injection molding.",
         imageId: "moodi-lamp-dfm-cross-section",
-        caption: "Slide 33: Cross-Sectional DFM Architecture for Injection & Additive Manufacturing",
+        caption: "Cross-Sectional Architecture for Injection Molding & 3D Printing",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-contain bg-white"
       },
@@ -411,34 +411,34 @@ export const ARCHIVE_PROJECTS = [
         title: "Form Cues: Curls, Curves & Geometric Fluting",
         desc: "Extracted surface wave mathematics from spiraling shells, cream swirls, and architectural facade ribbing.",
         imageId: "moodi-lamp-moodboard-fluting",
-        caption: "Slide 34: Visual Moodboard Guiding the Parametric Mathematical Toolpaths",
+        caption: "Visual Moodboard Guiding the Mathematical Print Paths",
         aspectClass: "aspect-[16/9]",
         fitMode: "object-cover"
       },
       {
         type: "thin_horizontal_strip",
         tag: "COMPUTATIONAL DESIGN",
-        title: "Grasshopper Parametric Wave Algorithm",
-        desc: "Formulated a custom Grasshopper script that translates mathematical wave sweeps into continuous single-line G-code toolpaths.",
+        title: "Grasshopper Algorithmic Wave Script",
+        desc: "Built a custom Grasshopper definition that converts mathematical wave curves directly into continuous single-wall 3D print instructions.",
         imageId: "moodi-lamp-grasshopper-toolpath",
-        caption: "Slide 35: Grasshopper Visual Script for Continuous Toolpath Wave Modulation",
+        caption: "Grasshopper Visual Script for Continuous Wave 3D Printing",
         aspectClass: "aspect-[21/7] md:aspect-[28/7]",
         fitMode: "object-contain bg-white"
       },
       {
         type: "thin_horizontal_strip",
         tag: "PROTOTYPING & WORKSHOP",
-        title: "Visual Optical Testing & Firmware Breadboards",
-        desc: "Printed test shades at varied frequencies to eliminate LED glare, paired with an Arduino circuit controlling PWM dimming and warm-to-cold CCT balance.",
+        title: "Visual Optical Testing & Electronics Breadboards",
+        desc: "Printed test shades at varied frequencies to eliminate harsh LED hotspots, paired with an Arduino circuit controlling brightness dimming and warm-to-cool white temperature.",
         imageId: "moodi-lamp-optical-shade-testing",
-        caption: "Slide 36: Optical Shade Testing Samples Array",
+        caption: "Optical Shade Testing Samples Array",
         aspectClass: "aspect-[21/8] md:aspect-[24/8]",
         fitMode: "object-cover"
       },
       {
         type: "pure_render_spread",
         imageId: "moodi-lamp-nonplanar-parting-line",
-        caption: "Slide 38: DFM Line-of-Draw Exploration: Non-Planar Parting Line CAD",
+        caption: "Mold Opening Study: Curved 3D Seam CAD Geometry",
         aspectClass: "aspect-[16/9] md:aspect-[16/9]",
         fitMode: "object-contain bg-white"
       },
@@ -446,16 +446,16 @@ export const ARCHIVE_PROJECTS = [
         type: "thin_horizontal_strip",
         tag: "PHYSICAL BUILD",
         title: "Ender 3 Continuous Printing & Base Post-Processing",
-        desc: "Fabricated functional working models using continuous spiral PETG printing, hand-sprayed fine texture ABS bases, and turned knobs.",
+        desc: "Fabricated working prototypes using continuous spiral translucent 3D printing, matte-textured plastic bases, and turned aluminum knobs.",
         imageId: "moodi-lamp-workshop-production",
-        caption: "Slide 41: Workshop Production: 3D Printing, Enclosure Sanding & Internal Soldering",
+        caption: "Workshop Production: 3D Printing, Enclosure Sanding & Internal Wiring",
         aspectClass: "aspect-[21/8] md:aspect-[24/8]",
         fitMode: "object-cover"
       },
       {
         type: "pure_render_spread",
         imageId: "moodi-lamp-domestic-setting",
-        caption: "Slide 44: Final Working Model in Illuminated Domestic Setting",
+        caption: "Final Working Prototype in Living Space Setting",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-cover"
       },
@@ -516,7 +516,7 @@ export const ARCHIVE_PROJECTS = [
         desc: "The current Scotch Magic Tape dispenser requires two hands to use, forcing the user to take both hands off of their project which needs holding down.",
         steps: ["Release the tape", "Pull the tape", "Cut the tape"],
         imageId: "scotch-two-hand-bottleneck",
-        caption: "Slide 04: The Two-Hand Frustration & Interaction Breakdown",
+        caption: "The Two-Hand Frustration & Interaction Breakdown",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-cover"
       },
@@ -536,7 +536,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Competitor & Analogous Products",
         desc: "Studied existing market tape tools alongside analogous single-hand products (jar openers, hole punchers, pizza cutting wheels, and paint rollers) to isolate intuitive tactile cues.",
         imageId: "scotch-analogous-benchmarking",
-        caption: "Slide 06: Benchmarking Existing & Analogous Physical Mechanisms",
+        caption: "Benchmarking Existing & Analogous Physical Mechanisms",
         aspectClass: "aspect-[16/10] md:aspect-[16/9]",
         fitMode: "object-contain bg-white"
       },
@@ -546,7 +546,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Generating Variety of Ideas",
         desc: "Brainstormed 6 functional categories: Cutting Wheel, Stack Sticky-Note Style, Earbuds with Blade on Cap, Mechanical Suction, and Foot Tether.",
         imageId: "scotch-ideation-matrix",
-        caption: "Slide 07: 6-Column Brainstorming Matrix Evaluating Functionality & Part Counts",
+        caption: "6-Column Brainstorming Matrix Evaluating Functionality & Part Counts",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-contain bg-white"
       },
@@ -566,7 +566,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Refined Concept — Notch & Pull (Slide to Hinge)",
         desc: "Reduced the number of parts by adopting a top notching hinge rather than a sliding cutter. Pressing down engages the concealed micro-blade; a light wrist flick tears the tape cleanly.",
         imageId: "scotch-slide-to-hinge-architecture",
-        caption: "Slide 09: Slide-to-Hinge Kinematic Conversion & Notching Tool Architecture",
+        caption: "Slide-to-Hinge Mechanical Conversion & Notching Blade Architecture",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-contain bg-white"
       },
@@ -576,7 +576,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Tabletop vs Handheld Dual-Mode Walkthrough",
         desc: "Tabletop Mode: Hold tape end -> Pull tape -> Press Notch Hinge -> Twist tape to tear off. Handheld Mode: Hold dispenser -> Roll tape directly on surface -> Press Notch Hinge -> Twist dispenser to tear off.",
         imageId: "scotch-usability-desktop-handheld",
-        caption: "Slide 10: 4-Step Interaction Sequences Comparing Desktop and Handheld Usability",
+        caption: "4-Step Interaction Sequences Comparing Desktop and Handheld Usability",
         aspectClass: "aspect-[16/9]",
         fitMode: "object-contain bg-white"
       },
@@ -586,7 +586,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Brand Language & Core Value Analysis",
         desc: "Resourcefulness is a core value at Scotch: 'Resourcefulness is about adapting, making do and doing more with what you've got. It's not about using less, but using smarter.'",
         imageId: "scotch-brand-language-study",
-        caption: "Slide 11: Deconstructing Packaging Variants, Color Architecture & Price Points",
+        caption: "Deconstructing Packaging Variants, Color Architecture & Price Points",
         aspectClass: "aspect-[16/10] md:aspect-[16/9]",
         fitMode: "object-contain bg-white"
       },
@@ -596,28 +596,28 @@ export const ARCHIVE_PROJECTS = [
         title: "Form — Making It Look More Scotch",
         desc: "Integrated functional silhouettes: contoured thumb notch hinge, finger rest grooves, and an anti-rollover base lip that anchors horizontal pull forces.",
         imageId: "scotch-form-evolution",
-        caption: "Slide 12: Form Iterations & Functional Feature Integration Array",
+        caption: "Form Iterations & Functional Feature Integration Array",
         aspectClass: "aspect-[16/10] md:aspect-[16/9]",
         fitMode: "object-contain bg-white"
       },
       {
         type: "pure_render_spread",
         imageId: "scotch-dual-mode-hero-render",
-        caption: "Slide 14: Dual-Mode Functional Hero Render",
+        caption: "Dual-Mode Functional Hero Render",
         aspectClass: "aspect-[16/12] md:aspect-[21/10]",
         fitMode: "object-cover"
       },
       {
         type: "pure_render_spread",
         imageId: "scotch-translucent-finish-render",
-        caption: "Slide 16: Final Production Model in Translucent Optical Finish",
+        caption: "Final Production Model in Translucent Optical Finish",
         aspectClass: "aspect-[16/9] md:aspect-[21/9]",
         fitMode: "object-cover"
       },
       {
         type: "pure_render_spread",
         imageId: "scotch-exploded-cmf-spool",
-        caption: "Exploded CMF & Internal Spool Fitment Render",
+        caption: "Exploded Material Layers & Internal Spool Fitment Render",
         aspectClass: "aspect-[16/9]",
         fitMode: "object-cover"
       },
@@ -634,7 +634,7 @@ export const ARCHIVE_PROJECTS = [
         title: "Did I hit the mark?",
         desc: "Verified against the kickoff success criteria: single-hand operation, true adherence to brand resourcefulness, and iconic Scotch visual transparency.",
         imageId: "scotch-success-verification",
-        caption: "Slide 17: Previously Set Success Criteria Confirmed Hit",
+        caption: "Kickoff Success Criteria Verification",
         aspectClass: "aspect-[16/10] md:aspect-[16/9]",
         fitMode: "object-contain bg-white"
       }

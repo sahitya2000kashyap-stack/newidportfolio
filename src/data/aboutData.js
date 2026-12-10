@@ -16,19 +16,19 @@ export const EDUCATION_DATA = [
 export const COMPETENCIES_DATA = [
   {
     category: "Industrial Design & Form Development",
-    details: "Form Semantics, User Ergonomics, CMF Strategy, Analogous Blocking, Clay & Visual Mockups"
+    details: "Form Language, Ergonomics, Color Material & Finish (CMF), Clay & Physical Mockups"
   },
   {
-    category: "Digital Ideation & Advanced Visualization",
-    details: "Blender (Procedural Material Shading, Fast Form Ideation & Cycles Rendering), KeyShot Studio"
+    category: "Digital Ideation & Visualization",
+    details: "Blender (Material Shading, Form Ideation & Physical Rendering), KeyShot Studio"
   },
   {
     category: "Computational & Parametric CAD",
-    details: "Rhino, Grasshopper (GhPython), SolidWorks (CSWP), Autodesk Inventor, Fusion 360"
+    details: "Rhino, Grasshopper Scripting, SolidWorks (CSWP), Autodesk Inventor, Fusion 360"
   },
   {
-    category: "Manufacturing Realization (DFM/DFA)",
-    details: "Injection Mould Core/Cavity, GD&T, Progressive Dies, Sheet Nesting"
+    category: "Manufacturing Engineering",
+    details: "Two-Part Injection Molds, Engineering Tolerances, Sheet Metal Stamping Dies & Nesting"
   }
 ];
 
@@ -84,7 +84,7 @@ export const HONORS_AND_CREDENTIALS = [
   {
     id: "cswa",
     title: "CSWA - SOLIDWORKS Associate",
-    subtitle: "Additive Manufacturing (DFAM & 3D Printing)",
+    subtitle: "Additive Manufacturing & 3D Printing",
     organization: "Dassault Systèmes",
     period: "2022",
     tag: "C-J6NKQF4RXT",
@@ -99,34 +99,34 @@ export const WORK_EXPERIENCE_DATA = [
     company: "Future Factory, Mumbai",
     period: "June 2025 — Present",
     duration: "Ongoing",
-    desc: "Developing mass-market appliances and structural mechanism systems for leading global consumer brands."
+    desc: "Developing mass-market appliances and mechanical housing systems for global consumer brands."
   },
   {
-    role: "CMF Design Intern",
+    role: "Color, Material & Finish (CMF) Intern",
     company: "Maruti Suzuki India, Gurgaon",
     period: "Jan 2025 — May 2025",
     duration: "5 Months",
-    desc: "User research, trends research, and 3D texture & illumination pattern generation with Grasshopper for passenger cabin interiors."
+    desc: "User and trend research alongside 3D surface texture and lighting pattern generation for vehicle cabin interiors."
   },
   {
     role: "Product Design Intern",
     company: "Webby Toys Pvt Ltd, Delhi",
     period: "June 2023 — Aug 2023",
     duration: "3 Months",
-    desc: "Designed interactive tabletop games under target price thresholds; DFM optimization for high-yield sheet nesting & injection moulding."
+    desc: "Designed interactive tabletop games within target unit cost limits, optimizing sheet-cut nesting and plastic part tooling."
   },
   {
     role: "Product Design Intern",
     company: "Webby Toys Pvt Ltd, Delhi",
     period: "June 2022 — July 2022",
     duration: "2 Months",
-    desc: "Design research, ideation, competitor analysis, prototyping, and CAD modeling for children aged 6 to 14. Pine wood workflow optimization."
+    desc: "User research, ideation, competitor analysis, prototyping, and 3D modeling for ages 6–14, streamlining pine wood production."
   },
   {
     role: "Application Engineer Trainee",
-    company: "Objectify Technologies Pvt Ltd, NOIDA",
+    company: "Objectify Technologies Pvt\u00A0Ltd, NOIDA",
     period: "Jan 2021 — June 2021",
     duration: "6 Months",
-    desc: "Design for Additive Manufacturing (DFAM), conformal cooling channel architecture for injection moulds, and RFQ technical client quotation."
+    desc: "Design for 3D printing, internal cooling channels for injection molds, and technical cost quotes for manufacturing clients."
   }
 ];

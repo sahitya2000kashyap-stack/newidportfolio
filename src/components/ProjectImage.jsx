@@ -74,8 +74,7 @@ export default function ProjectImage({
         loading={imageLoading}
         fetchPriority={imageFetchPriority}
         decoding={decoding}
-        width={width}
-        height={height}
+        {...(!isAutoHeight ? { width, height } : {})}
         onLoad={() => setIsLoaded(true)}
         className={`${fitMode} w-full ${isAutoHeight ? 'h-auto block' : 'h-full'} ${imgClassName} transition-opacity duration-300 ease-out ${
           withLoader ? (isLoaded ? 'opacity-100' : 'opacity-0') : 'opacity-100'

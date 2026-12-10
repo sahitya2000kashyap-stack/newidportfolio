@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, Download } from 'lucide-react';
 import ProjectImage from '../components/ProjectImage';
@@ -7,21 +7,16 @@ import { GraduationCapIcon, WrenchIcon } from '../components/Icons';
 import { 
   EDUCATION_DATA, 
   COMPETENCIES_DATA, 
-  CERTIFICATIONS_AND_AWARDS, 
   HONORS_AND_CREDENTIALS,
   WORK_EXPERIENCE_DATA 
 } from '../data/aboutData';
 
 /* --- PAGE 5: ABOUT ME --- */
 export default function AboutPage() {
-  useEffect(() => { 
-    window.scrollTo(0, 0); 
-  }, []);
-
   return (
     <div>
       <header className="max-w-[1400px] mx-auto px-6 md:px-12 pt-16 pb-20">
-        <Link to="/" className="group inline-flex items-center gap-2 font-mono text-xs text-neutral-500 hover:text-neutral-900 mb-10 transition-colors duration-150">
+        <Link to="/" className="group inline-flex items-center gap-2 font-mono text-xs text-neutral-600 hover:text-neutral-900 mb-10 transition-colors duration-150">
           <ArrowLeft className="size-4" strokeWidth={1.5} aria-hidden="true" />
           <span>Back to home</span>
         </Link>
@@ -42,7 +37,7 @@ export default function AboutPage() {
               <span className="text-neutral-500">built on tooling</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-600 leading-relaxed font-normal mb-8 max-w-2xl text-pretty">
-              Formal Industrial Design education from DTU and Offsite Pro, backed by four years of shopfloor Tool &amp; Die training. I build product languages, ergonomic hardware, and CMF specifications ready for mass tooling.
+              Formal Industrial Design education from DTU and Offsite Pro, backed by four years of shopfloor Tool &amp; Die training. I build product forms, ergonomic hardware, and material specifications ready for mass production.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -54,7 +49,7 @@ export default function AboutPage() {
                 <Download className="size-4" strokeWidth={1.5} aria-hidden="true" />
                 <span>Download Resume</span>
               </a>
-              <span className="font-mono text-xs text-neutral-500 tabular-nums">
+              <span className="font-mono text-xs text-neutral-600 tabular-nums">
                 PDF · 586 KB
               </span>
             </div>
@@ -76,7 +71,7 @@ export default function AboutPage() {
       {/* Brands Worked With */}
       <BrandLogos 
         headline="Brands & Industry Client Experience"
-        tagline="Design & manufacturing engagements across consumer appliances, cabin interior CMF, and additive manufacturing."
+        tagline="Design and manufacturing engagements across consumer appliances, vehicle cabin materials, and 3D-printed metal & polymer tooling."
       />
 
       <section className="bg-[#141415] py-24 text-[#ededed]">
@@ -88,35 +83,21 @@ export default function AboutPage() {
             <div className="lg:col-span-5 space-y-10">
               <div>
                 <h2 className="text-2xl md:text-3xl font-medium text-[#ededed] mb-4 text-balance">Education &amp; Toolmaking Background</h2>
-                <p className="text-[#a1a1a6] text-base font-normal leading-relaxed mb-6 text-pretty">
-                  Industrial design driven by user research, physical form development, and production tolerances. My toolmaking background keeps design intent intact through engineering handoff.
+                <p className="text-[#b4b4ba] text-base font-normal leading-relaxed text-pretty">
+                  Industrial design driven by user research, physical form development, and production tolerances so design intent survives factory engineering.
                 </p>
-                <div className="flex flex-wrap gap-2">
-                  {CERTIFICATIONS_AND_AWARDS.map((item, idx) => (
-                    <span 
-                      key={idx}
-                      className={`px-3 py-1 border rounded-md text-xs font-mono ${
-                        item.highlight 
-                          ? 'bg-[#232325] text-[#ededed] border-neutral-700' 
-                          : 'border-neutral-800 text-[#a1a1a6]'
-                      }`}
-                    >
-                      {item.label}
-                    </span>
-                  ))}
-                </div>
               </div>
 
               <div className="p-6 bg-[#19191b] rounded-xl border border-neutral-800 space-y-6">
                 <h3 className="flex items-center gap-2 text-[#ededed] text-sm font-medium">
-                  <GraduationCapIcon className="size-4 text-[#a1a1a6]" />
+                  <GraduationCapIcon className="size-4 text-[#b4b4ba]" />
                   <span>Formal Education</span>
                 </h3>
                 <div className="space-y-4 text-sm">
                   {EDUCATION_DATA.map((edu, idx) => (
                     <div key={idx} className={idx > 0 ? "border-t border-neutral-800 pt-4" : ""}>
-                      <h4 className="font-medium text-[#ededed]">{edu.title}</h4>
-                      <p className="text-[#a1a1a6] text-xs mt-1">{edu.institution}</p>
+                      <h4 className="font-medium text-[#ededed] text-balance">{edu.title}</h4>
+                      <p className="text-[#b4b4ba] text-xs mt-1 text-pretty">{edu.institution}</p>
                     </div>
                   ))}
                 </div>
@@ -124,14 +105,14 @@ export default function AboutPage() {
 
               <div className="p-6 bg-[#19191b] rounded-xl border border-neutral-800 space-y-6">
                 <h3 className="flex items-center gap-2 text-[#ededed] text-sm font-medium">
-                  <WrenchIcon className="size-4 text-[#a1a1a6]" />
+                  <WrenchIcon className="size-4 text-[#b4b4ba]" />
                   <span>Design Competencies</span>
                 </h3>
                 <div className="space-y-4 text-xs">
                   {COMPETENCIES_DATA.map((comp, idx) => (
                     <div key={idx} className={idx > 0 ? "border-t border-neutral-800 pt-4" : ""}>
-                      <span className="text-[#a1a1a6] block mb-1">{comp.category}</span>
-                      <p className="text-[#ededed] font-normal leading-relaxed">{comp.details}</p>
+                      <span className="text-[#b4b4ba] block mb-1">{comp.category}</span>
+                      <p className="text-[#ededed] font-normal leading-relaxed text-pretty">{comp.details}</p>
                     </div>
                   ))}
                 </div>
@@ -139,7 +120,7 @@ export default function AboutPage() {
             </div>
             
             <div className="lg:col-span-7">
-              <h2 className="font-mono text-xs text-[#a1a1a6] mb-6">Work Experience</h2>
+              <h2 className="font-mono text-xs text-[#b4b4ba] mb-6">Work Experience</h2>
               <div className="divide-y divide-neutral-800">
                 {WORK_EXPERIENCE_DATA.map((item, idx) => (
                   <div 
@@ -147,13 +128,13 @@ export default function AboutPage() {
                     className="py-6 first:pt-0 last:pb-0 flex flex-col md:flex-row justify-between gap-4"
                   >
                     <div>
-                      <h3 className="text-lg font-medium text-[#ededed]">{item.role}</h3>
-                      <p className="text-[#a1a1a6] text-sm mt-1">{item.company}</p>
+                      <h3 className="text-lg font-medium text-[#ededed] text-balance">{item.role}</h3>
+                      <p className="text-[#b4b4ba] text-sm mt-1 text-pretty">{item.company}</p>
                     </div>
                     <div className="md:text-right flex flex-col md:items-end gap-1">
                       <span className="text-[#ededed] text-sm font-mono tabular-nums">{item.period}</span>
-                      <span className="text-[#85858b] text-xs font-mono tabular-nums">{item.duration}</span>
-                      <p className="text-[#a1a1a6] text-sm max-w-sm md:text-right font-normal mt-1">{item.desc}</p>
+                      <span className="text-[#a1a1a6] text-xs font-mono tabular-nums">{item.duration}</span>
+                      <p className="text-[#b4b4ba] text-sm max-w-md md:text-right font-normal mt-1 text-pretty">{item.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -167,11 +148,11 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
               
               <div className="lg:col-span-5">
-                <h2 className="text-sm font-medium text-[#ededed] mb-2">
+                <h2 className="text-sm font-medium text-[#ededed] mb-2 text-balance">
                   Honors &amp; Certifications
                 </h2>
-                <p className="text-[#a1a1a6] text-sm font-normal leading-relaxed max-w-sm">
-                  Published software releases, national CAD medals, design press, and verified Dassault Systèmes credentials.
+                <p className="text-[#b4b4ba] text-sm font-normal leading-relaxed max-w-md text-pretty">
+                  Published software tools, national CAD awards, design press features, and verified SolidWorks certifications.
                 </p>
               </div>
 
@@ -184,28 +165,28 @@ export default function AboutPage() {
                     >
                       <div>
                         <div className="flex flex-wrap items-center gap-2">
-                          <h3 className="text-sm font-medium text-[#ededed]">
+                          <h3 className="text-sm font-medium text-[#ededed] text-balance">
                             {item.title}
                           </h3>
                           {item.tag && (
-                            <span className="text-xs font-mono text-[#a1a1a6] bg-[#19191b] border border-neutral-800 px-2 py-0.5 rounded tabular-nums">
+                            <span className="text-xs font-mono text-[#b4b4ba] bg-[#19191b] border border-neutral-800 px-2 py-0.5 rounded tabular-nums">
                               {item.tag}
                             </span>
                           )}
                         </div>
-                        <p className="text-[#a1a1a6] text-xs mt-1">
-                          {item.subtitle} <span className="text-neutral-600">&middot;</span> <span className="font-mono text-[#85858b]">{item.organization}</span>
+                        <p className="text-[#b4b4ba] text-xs mt-1 text-pretty">
+                          {item.subtitle} <span className="text-[#a1a1a6]">&middot;</span> <span className="font-mono text-[#a1a1a6]">{item.organization}</span>
                         </p>
                       </div>
 
                       <div className="flex items-center sm:justify-end gap-3 shrink-0">
-                        <span className="text-[#85858b] text-xs font-mono tabular-nums">{item.period}</span>
+                        <span className="text-[#a1a1a6] text-xs font-mono tabular-nums">{item.period}</span>
                         {item.link && (
                           <a 
                             href={item.link} 
                             target="_blank" 
                             rel="noopener noreferrer" 
-                            className="inline-flex items-center gap-1.5 text-xs font-mono text-[#a1a1a6] hover:text-white transition-colors duration-150 border border-neutral-800 hover:border-neutral-600 bg-[#19191b] px-2.5 py-1 rounded-md"
+                            className="inline-flex items-center gap-1.5 text-xs font-mono text-[#b4b4ba] hover:text-white transition-colors duration-150 border border-neutral-800 hover:border-neutral-600 bg-[#19191b] px-2.5 py-1 rounded-md"
                             title={`Verify ${item.title}`}
                           >
                             <span>{item.linkLabel || 'Verify'}</span>
