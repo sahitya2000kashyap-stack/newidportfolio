@@ -55,7 +55,7 @@ export default function HomePage() {
                         <span className="animate-ping motion-reduce:animate-none absolute inline-flex size-full rounded-full bg-orange-400 opacity-75"></span>
                         <span className="relative inline-flex rounded-full size-2 bg-orange-500"></span>
                       </span>
-                      <span>Published Extension · v3.3.0</span>
+                      <span>Published Extension · v3.4.0</span>
                     </span>
                     <ArrowUpRight className="size-4 text-neutral-400 group-hover:text-white transition-colors duration-150 shrink-0" strokeWidth={1.5} aria-hidden="true" />
                   </div>

@@ -43,7 +43,7 @@ export default function ExperimentsPage() {
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-neutral-800">
           <div className="flex flex-wrap items-center gap-3">
             <span className="bg-orange-500 text-black px-2.5 py-1 rounded-md font-mono text-xs font-medium tabular-nums">
-              v3.3.0
+              v3.4.0
             </span>
             <a 
               href="https://extensions.blender.org/add-ons/id-renderflo/"
@@ -106,13 +106,13 @@ export default function ExperimentsPage() {
             </a>
 
             <a 
-              href="/assets/id_renderflo-3.3.0-website-standalone.zip" 
-              download="id_renderflo-3.3.0-website-standalone.zip"
+              href="/assets/id_renderflo-3.4.0-website-standalone.zip" 
+              download="id_renderflo-3.4.0-website-standalone.zip"
               className="inline-flex items-center gap-2 bg-[#ededed] hover:bg-white active:scale-[0.98] text-[#141415] px-4 h-10 rounded-lg font-medium text-sm transition-[background-color,transform] duration-150 ease-out"
             >
               <Download className="size-4" strokeWidth={1.5} aria-hidden="true" />
               <span>Download .zip</span>
-              <span className="text-xs text-neutral-700 font-mono tabular-nums">424 KB</span>
+              <span className="text-xs text-neutral-700 font-mono tabular-nums">427 KB</span>
             </a>
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function ExperimentsPage() {
               <h3 className="text-sm font-medium text-balance">CAD Import Bridge</h3>
             </div>
             <p className="text-[#b4b4ba] text-xs font-normal leading-relaxed text-pretty">
-              Direct STEP, IGES, STL &amp; Rhino (<code className="text-[#ededed]">.3dm</code>) import with clean surface shading, true millimeter scale, and one-click model reload.
+              Direct STEP, IGES, STL &amp; Rhino (<code className="text-[#ededed]">.3dm</code>) import with nested Rhino layer hierarchy capture, clean surface shading, true millimeter scale, and one-click model reload.
             </p>
           </div>
 
